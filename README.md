@@ -1,17 +1,31 @@
-# recipe_book_app
+# 🍲 Recipe Book App
 
-A new Flutter project.
+A Recipe Book Application developed using Flutter.
 
-## Getting Started
+## Features
+- 8 delicious recipes.
+- Recipe images.
+- Breakfast, Lunch and Snacks categories.
+- Recipe details.
+- Ingredients and cooking instructions.
+- Add and remove favourite recipes.
+- Bottom navigation.
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+- Flutter
+- Dart
+- Material Design
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
+Screenshots will be added here.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## How to Run
+1. Clone this repository.
+2. Run `flutter pub get`.
+3. Run `flutter run`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Developer
+Kavery Palaniappan
+
+## Project
+VirtualWorks Lab – Task 2
